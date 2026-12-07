@@ -50,7 +50,7 @@ add(
         ["Devices", "iPhone and iPad, iOS / iPadOS 18.4 or later"],
         ["Languages", "English, Russian, Spanish, French, German, Italian, Chinese, Japanese, Korean"],
     ]) + """<h2>Privacy</h2>
-<p>Swipeo works with the system Photos library on your device and does not upload your photos to its own servers. The app uses analytics and subscription services. If an original is stored only in iCloud, iOS may download it so it can be shown. See the App Privacy section of the App Store listing and the <a href="https://emilsvetlichnyy.github.io/swipeclean-privacy/">privacy policy</a>.</p>
+<p>Swipeo works with the system Photos library on your device and does not upload your photos to its own servers. The app uses analytics and subscription services. If an original is stored only in iCloud, iOS may download it so it can be shown. See the App Privacy section of the App Store listing and the <a href="https://emilsvetlichnyy.app/swipeclean-privacy/">privacy policy</a>.</p>
 <h2>Price</h2>
 <p>Free to download. The free version has a daily limit on deletions, including one duplicate group a day. Premium, weekly or yearly, removes the limit. Current prices are on the App Store listing.</p>
 <h2>What it does not do</h2>
