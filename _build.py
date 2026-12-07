@@ -32,7 +32,7 @@ GROUPS = {
 from pages_a import PAGES as A  # noqa: E402
 from pages_b import PAGES as B  # noqa: E402
 from pages_c import PAGES as C  # noqa: E402
-from pages_d import PAGES as D  # noqa: E402
+from pages_d import PAGES as D, REDIRECTS  # noqa: E402
 
 PAGES = A + B + C + D
 ABOUT = "guides/swipeo-photo-cleaner-app"
@@ -319,6 +319,21 @@ def main() -> None:
         rel, html = page_html(pg)
         write(rel, html)
         urls.append(f"{BASE}/{rel}/")
+    for old, new in REDIRECTS.items():
+        assert any(f"{x['group']}/{x['slug']}" == new for x in PAGES), new
+        target = f"{BASE}/{new}/"
+        write(old, f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moved</title>
+  <link rel="canonical" href="{target}">
+  <meta http-equiv="refresh" content="0; url={target}">
+  <script>location.replace("{target}")</script>
+</head>
+<body><p>This page moved to <a href="{target}">{target}</a>.</p></body>
+</html>
+""")
     support_files(urls)
     (ROOT / ".nojekyll").write_text("")
     print(f"built {len(PAGES)} pages, {len(urls)} urls")

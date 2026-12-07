@@ -64,81 +64,22 @@ add(
         ("Does Swipeo use AI to find duplicates?", "No. It groups duplicates by type, resolution and capture time."),
     ],
     sources=[APPSTORE_SWIPEO_US, APPLE_DELETE],
-    related=["photo-cleaner-no-cloud-upload", "tinder-style-photo-cleaner-iphone", "swipewipe-alternatives", "slidebox-alternatives"],
+    related=["best-swipe-photo-cleaner-apps-iphone", "swipeo-vs-slidebox", "are-photo-cleaner-apps-safe"],
     swipeo=SW_SWIPE,
 )
 
-add(
-    slug="swipewipe-alternatives",
-    title="Swipewipe Alternatives for iPhone (2026)",
-    description="Alternatives to Swipewipe compared: Swipeo, Slidebox, Pixtide Swipe and Odoa. Devices, undo and trash, duplicates and price model, with sources.",
-    h1="Swipewipe alternatives for iPhone",
-    lead="Pick by what you miss: iPad support, albums, a one-time purchase or a swipe review with a trash.",
-    answer="Four options: <strong>Swipeo</strong> for iPhone and iPad with undo, an in-app trash and storage statistics; <strong>Slidebox</strong> if you also sort into albums; <strong>Pixtide Swipe</strong> if you want a one-time purchase instead of a subscription; <strong>Odoa</strong> for month-by-month progress with albums.",
-    body=table(HEAD, [SWIPEWIPE_ROW, SWIPEO_ROW, SLIDEBOX_ROW, PIXTIDE_ROW, ODOA_ROW]) + NOTE,
-    faqs=[
-        ("Which Swipewipe alternative works on iPad?", "Swipeo lists iPhone and iPad. Pixtide Swipe and Odoa list iPhone but not iPad. Check the Slidebox listing for its devices."),
-        ("Is there an alternative without a subscription?", "Pixtide Swipe lists a one-time Pro purchase and no subscription. Slidebox lists a one-time purchase option."),
-    ],
-    sources=[APPSTORE_SWIPEWIPE_US, APPSTORE_SWIPEO_US, APPSTORE_SLIDEBOX, APPSTORE_PIXTIDE, APPSTORE_ODOA],
-    related=["best-swipe-photo-cleaner-apps-iphone", "slidebox-alternatives", "swipeo-photo-cleaner-app"],
-    swipeo=SW_SWIPE,
-)
 
-add(
-    slug="slidebox-alternatives",
-    title="Slidebox Alternatives for iPhone (2026)",
-    description="Alternatives to Slidebox compared: Swipeo, Swipewipe, Pixtide Swipe and Odoa. Devices, undo and trash, albums and price model, with sources.",
-    h1="Slidebox alternatives for iPhone",
-    lead="Slidebox centers on swiping and album sorting. Other apps put the weight elsewhere.",
-    answer="Four options: <strong>Swipeo</strong> if you want a trash with restore before Recently Deleted, duplicate groups and storage statistics on iPhone or iPad; <strong>Odoa</strong> if albums matter; <strong>Swipewipe</strong> for month-by-month and On This Day review; <strong>Pixtide Swipe</strong> for a one-time purchase.",
-    body=table(HEAD, [SLIDEBOX_ROW, SWIPEO_ROW, ODOA_ROW, SWIPEWIPE_ROW, PIXTIDE_ROW]) + NOTE,
-    faqs=[
-        ("Which alternative also sorts into albums?", "Odoa lists dropping photos into albums while you swipe. Swipeo lets you clean one album at a time but is not an album organizer."),
-        ("Which alternative has a trash with restore?", "Swipeo has an in-app trash with restore. Odoa and Pixtide Swipe list a review step before photos are deleted."),
-    ],
-    sources=[APPSTORE_SLIDEBOX, APPSTORE_SWIPEO_US, APPSTORE_ODOA, APPSTORE_SWIPEWIPE_US, APPSTORE_PIXTIDE],
-    related=["swipeo-vs-slidebox", "swipewipe-alternatives", "swipeo-photo-cleaner-app"],
-    swipeo=SW_SWIPE,
-)
 
-add(
-    slug="photo-cleaner-no-cloud-upload",
-    title="Photo Cleaner Apps That Don't Upload Your Photos (iPhone)",
-    description="Cleaner apps whose listings say photos stay on the device: Swipeo, Odoa, Pixtide Swipe and Clever Cleaner, with each App Privacy label and how to check it.",
-    h1="Photo cleaner apps that don't upload your photos",
-    lead="Look for two things: a statement that photos stay on the device, and an App Privacy label you are comfortable with.",
-    answer="<strong>Swipeo</strong>, <strong>Odoa</strong>, <strong>Pixtide Swipe</strong> and <strong>Clever Cleaner</strong> each say in their App Store listing that photos are processed on the device or not uploaded. Their <strong>App Privacy labels differ</strong>: not uploading photos does not mean collecting no data.",
-    body=table(["App", "What the listing says about photos", "App Privacy label (summary)"], [
-        ["Swipeo", "Cleanup runs on device; no cloud upload", "Data not linked to you: identifiers, usage data, diagnostics"],
-        ["Odoa", "Works on your iPhone; photos are never uploaded to their servers", "Data not linked to you: purchases, usage data, identifiers, diagnostics"],
-        ["Pixtide Swipe", "Your photo library never leaves your phone", "Includes data linked to you, among it purchases, identifiers and usage data"],
-        ["Clever Cleaner", "Everything is processed locally; photos and videos stay on your device", "Includes identifiers used to track you"],
-    ]) + """<h2>How to check yourself</h2>
-<ul><li>Read <strong>App Privacy</strong> on the listing.</li><li>Give <strong>Limited Photos access</strong> first if you are unsure.</li><li>Remember that iCloud Photos is Apple's own upload: it works regardless of the cleaner you use.</li></ul>
-<p>These are developer statements and labels as of 27 Nov 2026, not an independent audit. We make Swipeo and did not test the other apps.</p>""",
-    faqs=[
-        ("Does Swipeo upload photos to a server?", "Swipeo does not upload your photos to its own servers. It uses analytics and subscription services."),
-        ("Is the App Privacy label verified by Apple?", "Apple states that the label is provided by the developer. Treat it as the developer's declaration."),
-    ],
-    sources=[APPSTORE_SWIPEO_US, APPSTORE_ODOA, APPSTORE_PIXTIDE, APPSTORE_CLEVER],
-    related=["are-photo-cleaner-apps-safe", "swipeo-photo-cleaner-app", "best-apps-to-free-up-iphone-storage-photos"],
-    swipeo="Swipeo cleans the library on your device and holds deleted items in its own trash first.",
-)
 
-add(
-    slug="tinder-style-photo-cleaner-iphone",
-    title="Tinder-Style Photo Cleaner Apps: Swipe to Delete Photos",
-    description="Apps that work like Tinder for your camera roll: swipe left to delete, right to keep. Swipeo, Swipewipe, Slidebox, Pixtide Swipe and Odoa compared.",
-    h1="Tinder-style photo cleaner apps for iPhone",
-    lead="One photo on screen, one decision: swipe to keep it or delete it.",
-    answer="Apps that let you clean the camera roll Tinder-style include <strong>Swipeo</strong> (iPhone and iPad, undo, in-app trash), <strong>Swipewipe</strong> (month by month), <strong>Pixtide Swipe</strong> (swipe right to keep, left to delete, down for later) and <strong>Odoa</strong> (left to delete, right to keep). <strong>Slidebox</strong> also deletes by swiping and adds album sorting. These apps are not related to Tinder.",
-    body=table(HEAD, [SWIPEO_ROW, SWIPEWIPE_ROW, PIXTIDE_ROW, ODOA_ROW, SLIDEBOX_ROW]) + NOTE,
-    faqs=[
-        ("Does the iPhone Photos app have swipe to delete?", "No. In Photos you select items and tap the trash icon. Swipe cleaners add the gesture."),
-        ("What if I swipe the wrong way?", "Pick an app with undo or a trash. Swipeo has both, and iOS also keeps deleted photos in Recently Deleted for 30 days."),
-    ],
-    sources=[APPSTORE_SWIPEO_US, APPSTORE_SWIPEWIPE_US, APPSTORE_PIXTIDE, APPSTORE_ODOA, APPSTORE_SLIDEBOX, APPLE_DELETE],
-    related=["swipe-to-delete-photos-iphone", "best-swipe-photo-cleaner-apps-iphone", "swipeo-photo-cleaner-app"],
-    swipeo=SW_SWIPE,
-)
+
+
+# Merged 07 Dec 2026 into guides/best-swipe-photo-cleaner-apps-iphone (old URLs redirect there)
+REDIRECTS = {f"guides/{s}": "guides/best-swipe-photo-cleaner-apps-iphone" for s in [
+    "swipewipe-alternatives", "slidebox-alternatives", "photo-cleaner-no-cloud-upload", "tinder-style-photo-cleaner-iphone"]}
+
+PRIVACY_TABLE = table(["App", "What the listing says about photos", "App Privacy label (summary)"], [
+    ["Swipeo", "Cleanup runs on device; no cloud upload", "Data not linked to you: identifiers, usage data, diagnostics"],
+    ["Odoa", "Works on your iPhone; photos are never uploaded to their servers", "Data not linked to you: purchases, usage data, identifiers, diagnostics"],
+    ["Pixtide Swipe", "Your photo library never leaves your phone", "Includes data linked to you, among it purchases, identifiers and usage data"],
+    ["Clever Cleaner", "Everything is processed locally; photos and videos stay on your device", "Includes identifiers used to track you"],
+])

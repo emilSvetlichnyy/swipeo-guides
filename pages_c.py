@@ -1,4 +1,5 @@
 from _src import *
+from pages_d import table, HEAD, NOTE, SWIPEO_ROW, SWIPEWIPE_ROW, SLIDEBOX_ROW, PIXTIDE_ROW, ODOA_ROW, PRIVACY_TABLE
 
 PAGES = []
 
@@ -221,33 +222,46 @@ add(
 add(
     group="guides",
     slug="best-swipe-photo-cleaner-apps-iphone",
-    checked="27 Nov 2026",
-    iso="2026-11-27",
+    checked="7 Dec 2026",
+    iso="2026-12-07",
     published="2026-11-21",
-    title="Swipe Photo Cleaner Apps for iPhone: What They Do Differently",
-    description="A factual look at swipe-to-delete photo cleaners on the App Store: how they work, what to compare, and where Swipeo fits. Dated, with sources.",
+    title="Swipe Photo Cleaner Apps for iPhone: Alternatives Compared",
+    description="Tinder-style swipe cleaners for the iPhone camera roll compared: Swipewipe and Slidebox alternatives, undo and trash, privacy labels, price models. Dated, with sources.",
     h1="Swipe photo cleaner apps for iPhone compared",
-    lead="Many apps use the same swipe idea. These are the differences worth checking.",
-    answer="Swipe cleaners show one photo at a time: <strong>swipe to keep or delete</strong>. Examples are <strong>Swipewipe</strong> (month-by-month review), <strong>Slidebox</strong> (album sorting), <strong>Pixtide Swipe</strong> (one-time Pro purchase) and <strong>Swipeo</strong> (iPhone and iPad, undo, in-app trash, duplicate groups, storage statistics). They differ in <strong>trash or undo</strong>, <strong>sorting (by month or category)</strong>, <strong>free limits</strong> and <strong>privacy</strong>. Facts below come from App Store listings (checked 21 Nov 2026; Swipeo row 27 Nov 2026) and may change.",
-    body="""<table><thead><tr><th>App (listing)</th><th>What the listing says</th></tr></thead><tbody>
-<tr><td>Swipewipe: Photo Cleaner (MWM)</td><td>Swipe-style camera roll cleanup; free with in-app purchases</td></tr>
+    lead="Many apps use the same swipe idea. These are the differences worth checking, whichever app you are leaving.",
+    answer="Swipe cleaners show one photo at a time: <strong>swipe to keep or delete</strong>, like Tinder for the camera roll (they are not related to Tinder). Common picks are <strong>Swipewipe</strong> (month-by-month review), <strong>Slidebox</strong> (album sorting), <strong>Pixtide Swipe</strong> (one-time Pro purchase), <strong>Odoa</strong> (albums and a review pile) and <strong>Swipeo</strong> (iPhone and iPad, undo, in-app trash, duplicate groups, storage statistics). They differ in <strong>trash or undo</strong>, <strong>sorting</strong>, <strong>free limits</strong>, <strong>iPad support</strong> and <strong>privacy labels</strong>. Facts come from App Store listings (checked 21–27 Nov 2026) and may change.",
+    body=table(HEAD, [SWIPEO_ROW, SWIPEWIPE_ROW, SLIDEBOX_ROW, PIXTIDE_ROW, ODOA_ROW]) + NOTE + """
+<h2>How the swipe works in each app</h2>
+<p>The gesture is the same idea everywhere, but the directions differ. <strong>Pixtide Swipe</strong> lists right to keep, left to delete and down for later. <strong>Odoa</strong> and <strong>Photo Cleaner: SwipeAway</strong> list left to delete, right to keep. <strong>Swipeo</strong> also has keep and delete buttons for one-handed use and an undo button for the last decision. The built-in Photos app has no swipe to delete: you select items and tap the trash icon.</p>
+<h2>If you are leaving Swipewipe</h2>
+<p>Decide what you miss. For <strong>iPad</strong>, Swipeo lists iPhone and iPad; Pixtide Swipe and Odoa list iPhone only. For <strong>no subscription</strong>, Pixtide Swipe lists a one-time Pro purchase and Slidebox a one-time option. For <strong>albums</strong>, look at Slidebox or Odoa.</p>
+<h2>If you are leaving Slidebox</h2>
+<p>Slidebox centers on swiping plus album sorting. <strong>Odoa</strong> also drops photos into albums while you swipe. <strong>Swipewipe</strong> puts the weight on month-by-month and On This Day review. <strong>Swipeo</strong> lets you clean one album at a time but is not an album organizer; it adds an in-app trash with restore and duplicate groups. A side-by-side of the two is in <a href="../swipeo-vs-slidebox/">Swipeo vs Slidebox</a>.</p>
+<h2>Cleaners that say they don't upload your photos</h2>
+<p>Look for two things: a statement that photos stay on the device, and an App Privacy label you are comfortable with. Not uploading photos does not mean collecting no data.</p>
+""" + PRIVACY_TABLE + """
+<p>Apple states that App Privacy labels are provided by the developer, so treat them as declarations, not an audit. iCloud Photos is Apple's own upload and works regardless of the cleaner you use. If unsure, give <strong>Limited Photos access</strong> first.</p>
+<h2>Other swipe cleaners on the App Store</h2>
+<table><thead><tr><th>App (listing)</th><th>What the listing says</th></tr></thead><tbody>
 <tr><td>Clean Camera Roll</td><td>Swipe to delete; shows storage freed per deletion; left deletes, right keeps</td></tr>
 <tr><td>Swipy: Photo Delete Swipe</td><td>Photos and videos; free with in-app purchases; iOS 16 or later</td></tr>
 <tr><td>Camera Roll Cleaner (Wyprr)</td><td>Adds a trash review step before permanent deletion</td></tr>
 <tr><td>Photo Delete Swipe: Swiper</td><td>Swiped-away photos go to a trash area before final deletion</td></tr>
 <tr><td>Photo Cleaner: SwipeAway</td><td>Left to delete, right to keep; month-by-month timeline</td></tr>
-<tr><td>Swipeo</td><td>iPhone and iPad; swipe or tap to keep or delete; undo; in-app trash with restore; duplicate groups (not AI); storage statistics; review sets such as screenshots, bursts, Live Photos and large videos; processed on the device; free daily limit, Premium removes it</td></tr>
 </tbody></table>
 <h2>How to choose</h2>
-<ul><li>Pick an app with a <strong>trash or undo</strong>.</li><li>Read the <strong>privacy label</strong> and check what happens with photo access.</li><li>Check the <strong>free limit</strong> so you are not surprised mid-session.</li><li>Look at recent reviews and update dates: many listings are new with similar names.</li></ul>
-<p>We make Swipeo, so weigh our row accordingly. Facts in other rows are only what the listings say; we did not test those apps.</p>""",
+<ul><li>Pick an app with a <strong>trash or undo</strong>: a wrong swipe is the most common mistake.</li><li>Read the <strong>privacy label</strong> and check what happens with photo access.</li><li>Check the <strong>free limit</strong> so you are not surprised mid-session.</li><li>Need iPad? Check the device list on the listing.</li><li>Look at recent reviews and update dates: many listings are new with similar names.</li></ul>""",
     faqs=[
-        ("Which swipe cleaner is the best?", "There is no neutral winner. Compare trash, privacy, limits and price against your needs."),
-        ("Do swipe apps delete permanently?", "Safer ones hold items in a trash first. After that, iOS keeps deleted photos in Recently Deleted for 30 days."),
+        ("Which swipe cleaner is the best?", "There is no neutral winner. Compare trash, privacy, limits, devices and price against your needs."),
+        ("Does the iPhone Photos app have swipe to delete?", "No. In Photos you select items and tap the trash icon. Swipe cleaners add the gesture."),
+        ("What if I swipe the wrong way?", "Pick an app with undo or a trash. After an app deletes a photo, iOS keeps it in Recently Deleted for 30 days."),
+        ("Which alternative works on iPad?", "Swipeo lists iPhone and iPad. Pixtide Swipe and Odoa list iPhone but not iPad. Check the Swipewipe and Slidebox listings for their devices."),
+        ("Is there a swipe cleaner without a subscription?", "Pixtide Swipe lists a one-time Pro purchase and no subscription. Slidebox lists a one-time purchase option."),
+        ("Which swipe cleaner also sorts into albums?", "Slidebox and Odoa list album sorting while you swipe."),
         ("Is Swipeo free?", "It has a free tier with a daily limit on deletions; Premium removes the limit."),
     ],
-    sources=[APPSTORE_SWIPEWIPE, APPSTORE_CLEANCAMERA, APPSTORE_SWIPY, APPSTORE_WYPRR, APPSTORE_SWIPER, APPSTORE_SWIPEAWAY, APPSTORE_SWIPEO],
-    related=["swipewipe-alternatives", "tinder-style-photo-cleaner-iphone", "swipe-to-delete-photos-iphone", "are-photo-cleaner-apps-safe", "swipeo-vs-slidebox", "best-apps-to-delete-duplicate-photos-iphone", "best-apps-to-free-up-iphone-storage-photos"],
+    sources=[APPSTORE_SWIPEO_US, APPSTORE_SWIPEWIPE_US, APPSTORE_SLIDEBOX, APPSTORE_PIXTIDE, APPSTORE_ODOA, APPSTORE_CLEVER, APPSTORE_CLEANCAMERA, APPSTORE_SWIPY, APPSTORE_WYPRR, APPSTORE_SWIPER, APPSTORE_SWIPEAWAY, APPLE_DELETE],
+    related=["swipeo-vs-slidebox", "swipe-to-delete-photos-iphone", "are-photo-cleaner-apps-safe", "swipeo-photo-cleaner-app", "best-apps-to-delete-duplicate-photos-iphone", "best-apps-to-free-up-iphone-storage-photos"],
     swipeo="You are reading a page by the developer of Swipeo. " + SW_SWIPE,
 )
 
@@ -371,7 +385,7 @@ add(
         ("Why is my storage still full after deleting photos?", "Deleted photos stay in Recently Deleted for 30 days and still use space until you delete them there."),
     ],
     sources=[APPSTORE_CLEVER, APPSTORE_CMP, APPSTORE_SLIDEBOX, APPSTORE_PIXTIDE, APPSTORE_ODOA, APPSTORE_SWIPEO_US, APPLE_STORAGE, MACRUMORS_GUIDE],
-    related=["photo-cleaner-no-cloud-upload", "iphone-storage-full-photos", "iphone-photo-cleanup-checklist", "best-swipe-photo-cleaner-apps-iphone", "best-apps-to-delete-duplicate-photos-iphone"],
+    related=["iphone-storage-full-photos", "iphone-photo-cleanup-checklist", "best-swipe-photo-cleaner-apps-iphone", "best-apps-to-delete-duplicate-photos-iphone"],
     swipeo="Swipeo is a swipe cleaner: one photo at a time, with an in-app trash before anything reaches the iPhone's Recently Deleted. " + SW_SWIPE,
 )
 
@@ -407,6 +421,6 @@ add(
         ("Are both free?", "Both can be started free. Check each listing for what is included in the free tier and in the paid options."),
     ],
     sources=[APPSTORE_SLIDEBOX, APPSTORE_SWIPEO_US, APPLE_DELETE],
-    related=["slidebox-alternatives", "best-swipe-photo-cleaner-apps-iphone", "swipe-to-delete-photos-iphone", "best-apps-to-free-up-iphone-storage-photos"],
+    related=["best-swipe-photo-cleaner-apps-iphone", "swipeo-vs-slidebox", "swipe-to-delete-photos-iphone", "best-apps-to-free-up-iphone-storage-photos"],
     swipeo="Swipeo reviews your own Photos library one card at a time and keeps deleted items in its trash first. " + SW_SWIPE,
 )
